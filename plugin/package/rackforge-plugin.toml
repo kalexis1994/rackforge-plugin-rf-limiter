@@ -3,7 +3,7 @@ id = "org.rackforge.rf-limiter"
 name = "RF-Limiter"
 short_name = "RF-LIM"
 vendor = "RackForge Community"
-version = "0.2.1"
+version = "0.2.2"
 description = "A lookahead true-peak limiter with a guaranteed final ceiling, programme-dependent release, stereo or dual-mono operation, delta audition, live levels, and gain-reduction history."
 kind = "effect"
 state_version = 2
@@ -35,8 +35,8 @@ minor = 9
 icon = "branding/icon.png"
 banner = "branding/banner.png"
 splash = "branding/splash.png"
-background_color = "#0E1216"
-accent_color = "#E4553F"
+background_color = "#251F15"
+accent_color = "#F5C15E"
 
 [component]
 abi = "wasm-v1"
